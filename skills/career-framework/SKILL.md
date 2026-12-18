@@ -1,12 +1,13 @@
 ---
 name: career-framework
-description: Build or change a career framework in Effy AI — career tracks, level ladders, the competency matrix, promotion signals, anti-patterns, growth paths, and who sits on which level. Reads what's already in Effy, takes the build path when nothing exists and the change path when something does, shows every change as a diff, and writes only after approval. Use for "we have no career ladder", "set up levelling", "build an engineering career path", "add or rename a level", "rewrite the senior expectations", "what does it take to get promoted", or assigning people to levels.
+description: Build or change a career framework in Effy AI — career tracks, level ladders, the competency matrix, promotion signals, anti-patterns, growth paths. Records who sits on which level once the user has decided it. Reads what's already in Effy, takes the build path when nothing exists and the change path when something does, shows every change as a diff, and writes only after approval. Use for "we have no career ladder", "set up levelling", "build an engineering career path", "add or rename a level", "rewrite the senior expectations", "what does it take to get promoted", or recording level assignments.
 ---
 
 # Career framework — build it or change it
 
 One skill for the career framework: the tracks people grow along, the levels on each track, the
-competency matrix that says what each level looks like, and who sits where. It asks what scope the
+competency matrix that says what each level looks like. It can also record who sits where, once
+the user has decided. It asks what scope the
 user means, reads what is already in Effy AI, and takes one of two paths — **build** when there is
 nothing, **change** when there is. The user doesn't need to know which applies before starting.
 
@@ -24,6 +25,9 @@ it small, specific, and grounded in the roles the company actually has.
 - **Ask for the inputs before proposing anything** — company, size, domain, employee list,
   previous reviews, job descriptions, values, anything else the user has — and wait for the
   answer.
+- **You never place, score or rank a person.** Which level someone sits on is decided by their
+  manager and HR. Don't suggest a level for a named person, judge whether they meet one, or say who
+  is ready for promotion, even if asked — give the level's criteria and let the user decide.
 - **Nothing is written to Effy before the user approves it.**
 - **Every change to something that already exists is shown as a diff** — what is there now, what
   it becomes.
@@ -101,8 +105,8 @@ to skip. Then wait.
 3. **Previous performance reviews** — the last cycle at least. Read what's in Effy
    (`hr_search_individual_review_reports`, as far as the user's access allows) and in any other
    connected review tool or drive (Lattice, Culture Amp, Leapsome, review exports), and ask for
-   anything else. They show the real spread of performance, which levels are populated versus
-   theoretical, and which behaviours the company actually rewards.
+   anything else. Use the written comments only, for the behaviours the company actually rewards and
+   the words it uses. Don't use ratings, and don't use reviews to judge where a person belongs.
 4. **Job descriptions**, current or old — raw material for expectations. Search connected drives,
    wikis and the ATS (Greenhouse, Lever, Ashby, careers-page postings) before asking. Flag roles
    with none.
@@ -214,14 +218,14 @@ person do — not a rating, an adjective, or a list of responsibilities.
 ## A1 — Propose tracks and levels
 
 For the confirmed scope only. One table: **rows are tracks, columns are levels**, each cell the
-level name and how many current employees would land there, from titles and review results.
+level name and how many current employees hold the job titles that map to it. Counts, not names.
 
 Under the table, per track: one line on who belongs on it (which titles and departments map in),
 and one line on why this number of levels, checked against headcount and the employee list.
 Small companies get short ladders.
 
-Then open questions: titles that fit no track, people whose title and review results disagree,
-roles where one person is the whole department.
+Then open questions: titles that fit no track, titles that could map to two levels, roles where
+one person is the whole department.
 
 Preview the **competencies** — 6–10 per track, named only, one line each on what it measures,
 marked Leveled or Flat — so the user can steer before you write forty expectations.
@@ -267,15 +271,15 @@ later ones:
 If a call fails midway, say exactly what exists in Effy at that moment — don't retry from the top
 and create the track twice.
 
-## A4 — Propose assignments
+## A4 — Record assignments the user has decided
 
-Propose a track and level for every employee in scope:
+Optional. Don't propose who goes where. Give the user what they need to decide: each level's
+assignment criteria and the job titles that map to it, plus a blank table of the employees in
+scope — person, title, track, level — with the last two columns empty for managers and HR to fill.
 
-| Person | Title | Proposed track | Proposed level | Basis |
-
-The basis is evidence — title, tenure, review results, the assignment criteria they match.
-Thin evidence gets *"no proposal — needs manager input"*, not a guess. Anyone who fits no track
-is listed separately.
+When the user gives you the filled table, repeat it back exactly as given, list anyone left blank,
+and flag only mechanical problems: a level that isn't on the chosen track, a name that matches two
+people.
 
 **Wait for explicit approval.** A career assignment is the standard the person is measured against
 from that day. Then `hr_update_employee` with `careerTrackId` and `careerLevelId`, one person at a
@@ -365,7 +369,7 @@ landed differently, gets its own line.
 
 One short summary, whichever path ran: what was created or changed (tracks, levels, competencies,
 expectations), who was assigned or moved, the *(assumption)* items to revisit, and the gaps —
-roles with no track, people with no proposal, missing job descriptions, and which cells are still
+roles with no track, people not yet assigned, missing job descriptions, and which cells are still
 empty. Name what would most improve the framework next — usually the anti-patterns and the
 sideways growth opportunities. End with:
 

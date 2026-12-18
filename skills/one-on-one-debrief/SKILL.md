@@ -1,6 +1,6 @@
 ---
 name: one-on-one-debrief
-description: Turn the record of a 1-on-1 that just happened — a recording, transcript, notetaker summary or rough notes — into structured notes: summary, what was discussed, what was decided, checkable action items with owners and dates, feedback in SBI form, and what to carry forward; optionally saved to Effy AI. Use when the user says "debrief my 1:1 with…", "write up my 1-on-1", "clean up these 1:1 notes", or pastes notes from a conversation with a direct report.
+description: Turn the record of a 1-on-1 that just happened — a recording, transcript, notetaker summary or rough notes — into structured notes — summary, what was discussed, what was decided, checkable action items with owners and dates, feedback in SBI form, and what to carry forward; optionally saved to Effy AI. Use when the user says "debrief my 1:1 with…", "write up my 1-on-1", "clean up these 1:1 notes", or pastes notes from a conversation with a direct report.
 ---
 
 # Debrief a 1-on-1

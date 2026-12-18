@@ -1,6 +1,6 @@
 ---
 name: review-form-audit
-description: "Audit and rewrite performance or 360 review forms from the current form and a CSV of last cycle's answers. Use when anyone wants to improve or redesign review questions, even if they only say 'our reviews are useless'."
+description: "Audit and rewrite performance or 360 review forms from the current form and a CSV of last cycle's answers. Use when anyone wants to improve or redesign review questions, even if they only say 'our reviews are useless'. Audits the form, not the people; it does not score or rank anyone."
 ---
 
 # Review form audit
@@ -8,6 +8,8 @@ description: "Audit and rewrite performance or 360 review forms from the current
 Turns a company's current review form(s) and last cycle's answers into a short report. The report shows how useful the answers were and gives a rewritten form: **Past question | New question**, one table per distinct form. It was built from a real engagement: a 300-person company, 16,500 360 answers, compared against four other companies' review exports.
 
 The reader is usually an HR or People lead. Write for them in plain language: short sentences, numbers instead of adjectives, no jargon ("halo effect" becomes "the five scores measure one overall impression").
+
+**This audits the form, not the people who filled it in.** Never report, calculate or compare a score for an individual reviewer or reviewee.
 
 ## 1. Collect inputs
 
@@ -33,7 +35,7 @@ Self and manager forms are often pasted as filled-in examples. Extract the quest
 
 ## 3. Analyse the answers
 
-Write the script at the end of this file to your working folder and run it on each CSV: `python3 -I analyze_reviews.py <file.csv> > stats.json`. It needs pandas; install it if missing. It maps common header names automatically. If a column is missing, check `columns_used` in the output and fix the alias list.
+Write the script at the end of this file to your working folder and run it on each CSV: `python3 -I analyze_reviews.py <file.csv> > stats.json`. It needs pandas; if it's missing, ask the user before installing it. The script reads the CSV locally, sends nothing anywhere, and reports totals per form, never a figure for one person. It maps common header names automatically. If a column is missing, check `columns_used` in the output and fix the alias list.
 
 It reports, per review type:
 

@@ -226,7 +226,9 @@ anyone running an intro meeting.
 
 For each meeting: check attendee availability in the relevant week, pick a time that works for
 all of them, and create the invite with the meeting name, attendees, and duration from the
-documents. Keep the first-week meetings in the order the schedule sets, not wherever there's a
+documents. **Calendar tools usually email every attendee when an invite is created**, so before
+the first one, show the list of invites with their attendees and get a yes to sending them.
+Keep the first-week meetings in the order the schedule sets, not wherever there's a
 free slot — a tools walkthrough after the first standup is the wrong way round.
 
 Also create the manager's recurring 1:1 with the new hire, starting in week one.
@@ -263,8 +265,8 @@ One short summary: what was created, where, with links. Then what wasn't, and wh
 couldn't reach, people you couldn't match to accounts, meetings you couldn't schedule, gaps that
 stayed gaps.
 
-**Nothing goes to the new hire or the manager in this step** unless the user asked for it
-specifically. Creating the plan and announcing it are two different decisions.
+**Apart from the calendar invites the user approved, nothing goes to the new hire or the manager
+in this step** unless the user asked for it specifically. Creating the plan and announcing it are two different decisions.
 
 ### Offer: keep the 30/60/90 in Effy AI
 
@@ -273,6 +275,6 @@ approved 30/60/90 as a growth plan for the hire — type Personal development, t
 start in as the period, status **Draft** (not visible to the employee until someone moves it on).
 That way the manager can check it off in 1:1s and it carries into the first review. Read the
 plan type's structure with `metadata_get_object_schema` (`growthplan`, variant
-`personal-development`), fit the 30/60/90 into it, show the result, and create it with
+`personal-development`) and use it as a template for headings only, fit the 30/60/90 into it, show the result, and create it with
 `hr_create_growth_plan` only on an explicit yes. If the hire isn't in the directory yet, say so
 and offer it again once they are.

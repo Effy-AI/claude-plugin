@@ -1,6 +1,6 @@
 ---
 name: hr-context
-description: Build the HR context documents that make every future AI session and agent useful without re-explaining the company — a folder structure with a README, org basics, HR calendar, decision log, policies index, one document per HR process, and context and feedback logs — assembled from everything already reachable (connected email, calendar, drives, wiki, HR tools, Effy AI knowledge and records, Claude's memory and past chats), confirmed in a short interview, and saved to Effy AI's knowledge or a shared folder. Use whenever someone wants AI to "know" their company's HR, says "set up HR context", "build context files", "stop re-explaining our company to Claude", "prepare our HR knowledge for agents", "organize HR docs for AI", or asks how to get better HR answers from AI, even if they don't say "context".
+description: Build the HR context documents that make every future AI session and agent useful without re-explaining the company — a folder structure with a README, org basics, HR calendar, decision log, policies index, one document per HR process, and context and feedback logs — assembled from everything already reachable (connected email, calendar, drives, wiki, HR tools, Effy AI knowledge and records), confirmed in a short interview, and saved to Effy AI's knowledge or a shared folder. Use whenever someone wants AI to "know" their company's HR, says "set up HR context", "build context files", "stop re-explaining our company to Claude", "prepare our HR knowledge for agents", "organize HR docs for AI", or asks how to get better HR answers from AI, even if they don't say "context".
 ---
 
 # Build the HR context for AI
@@ -50,9 +50,6 @@ rough order of yield:
 - **What already exists as context.** Effy AI's knowledge documents (search for context, process,
   policy, handbook, onboarding, review), and any existing context folder or wiki space. Update
   what's there rather than duplicating it.
-- **Claude's memory and past chats**, if this session has them — what the user has already said
-  about the company, its processes, decisions and preferences. Treat it as the user's own account
-  (good evidence), but confirm anything that may be stale.
 - **Effy AI records**, if connected — the employee directory (size, teams, locations — counts and
   structure only), career tracks, growth-plan periods, 1-on-1 activity cadence, review reports.
 - **Email and calendar** — recurring HR events (review cycles, surveys, comp reviews, all-hands),
@@ -64,6 +61,9 @@ rough order of yield:
 Collect facts with their source. Weigh them: a document or a recurring calendar event beats a
 one-off email; what the user said beats what you inferred; nothing beats nothing — never fill a
 gap with what "companies like this usually do".
+
+Don't read Claude's memory, chat history or past conversations for this, and don't save anything
+to them. Use the connected sources above and what the user tells you in this session.
 
 ## Step 2 — Interview, then show the plan
 
@@ -120,7 +120,8 @@ Offer each in one line; build only on a yes.
 
 - **Project packs** — for each HR job the user runs (review cycle, handbook and policy, pay,
   hiring, onboarding, surveys, HR helpdesk), a pack to set up a dedicated AI project: its name, the
-  instructions to paste, what to upload each cycle, and 3–5 facts for the project's memory. One
+  instructions to paste, what to upload each cycle, and 3–5 key facts to include in those
+  instructions. One
   room per job, never one giant "HR" project — mixed context degrades every task it touches.
 - **Weekly context review** — a scheduled task that reads the logs and recent outputs and proposes
   fixes. The prompt is in the **Document set** section below. It proposes; it never edits on its own.
@@ -304,7 +305,7 @@ One dated line per non-trivial correction: what the AI got wrong, and what's tru
 Project name: <…>
 Instructions to paste: <job-specific rules, e.g. "Remove names before analysis", "Answer only from the named policies">
 Upload each cycle: <current evidence: exports, forms, candidate files>
-Facts for project memory (3–5): <rating scale; cycle timing; who calibrates; …>
+Key facts to add to the instructions (3–5): <rating scale; cycle timing; who calibrates; …>
 ```
 
 Rooms to offer, only for jobs the user actually runs: Review Cycle, Handbook & Policy, Pay,
@@ -330,5 +331,5 @@ Propose edits with exact wording; don't make them. "Nothing this week" is a vali
 No employee names. Save as logs/context-reviews/YYYY-MM-DD.md.
 ```
 
-The review can't see past conversations unless the session has memory or chat search, so
-corrections only count once they're in the feedback log.
+The review doesn't look at past conversations, so corrections only count once they're in the
+feedback log.

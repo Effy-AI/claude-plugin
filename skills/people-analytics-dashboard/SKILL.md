@@ -1,6 +1,6 @@
 ---
 name: people-analytics-dashboard
-description: Build a people analytics dashboard — headcount, attrition, engagement, performance, mobility, pay equity, hiring, absence, D&I, workforce planning — from the user's connected HR tools or uploaded exports, with a comparison on every KPI and the formula under every chart. Finds which tools hold people data, says what each export would unlock, and falls back to a labelled sample dashboard if there's no data. Use when the user asks for an HR dashboard, people metrics, turnover or attrition analysis, headcount report, eNPS trend, pay gap numbers, or "what HR metrics should I track".
+description: Build a people analytics dashboard — headcount, attrition, engagement, performance, mobility, pay equity, hiring, absence, D&I, workforce planning — from the user's connected HR tools or uploaded exports, with a comparison on every KPI and the formula under every chart. Finds which tools hold people data, says what each export would unlock, and falls back to a labelled sample dashboard if there's no data. Shows groups only, never a score, ranking or risk flag for an individual. Use when the user asks for an HR dashboard, people metrics, turnover or attrition analysis, headcount report, eNPS trend, pay gap numbers, or "what HR metrics should I track".
 ---
 
 # Build a people analytics dashboard
@@ -16,16 +16,20 @@ Work in three phases. Don't build anything until phase 2 is done.
 - **No invented numbers.** Every figure comes from data the user gave you or a tool you read. If
   you build the sample version, label it as sample on every screen.
 - **Anonymity threshold of 5.** Any survey-derived slice with fewer than five respondents is
-  suppressed and shown as "n<5". Individual-level views (flight risk, pay) carry a visible note
-  that they're for HR and the direct manager only.
+  suppressed and shown as "n<5". The same minimum applies to every performance, pay and attrition
+  slice, including what a filter combination leaves.
+- **Groups only.** No block scores, ranks, lists or flags an individual employee or manager, named
+  or labelled: no flight-risk list, no manager league table, no one-dot-per-person chart. If the
+  user asks for one, say this dashboard reports on groups and offer the department-level view.
+  Embed only aggregated figures in the page, never person-level rows.
 - **State the denominator.** Turnover uses headcount at the start of the period unless the catalog
   below says average headcount. Mixing denominators across cards makes the numbers disagree with
   each other.
 - **A number without a comparison is decoration.** Every KPI carries a delta against the prior
   period or a benchmark the user supplied. If neither exists, say "no comparison available" rather
   than showing a bare figure. Don't supply benchmarks from memory.
-- **A predictive score without its drivers is ignored.** If you show flight risk or an attrition
-  forecast, show the reasons next to the score, and only build them when the data supports it.
+- **A forecast without its basis is ignored.** If you show an attrition forecast, it is for the
+  company or a department, with the method next to it, and only when the data supports it.
 - **No compensation or legal advice.** Pay-equity numbers are reported as findings; decisions on
   them need HR, finance or legal.
 
@@ -38,7 +42,7 @@ growth plans, career levels, applicants, requisitions, time off, or files and sp
 Rippling, Deel, Gusto, Workday, Lattice, Leapsome, Culture Amp, 15Five, Greenhouse, Lever, Ashby,
 Effy AI. In Effy AI: the employee directory feeds headcount and span of control, review reports
 feed performance, growth plans feed growth-plan coverage, career tracks and assignments feed level
-mix, and 1-on-1 activities show 1:1 cadence per manager.
+mix, and 1-on-1 activities show 1:1 cadence per department.
 
 For each candidate, make one small read to confirm the fields exist and are populated. A
 "department" column that's empty for everyone means that block can't segment.
@@ -59,7 +63,7 @@ phase 1 already covers):
 | Employee list — ID, department, manager, level, start date, contract type, location; gender optional | Headcount & composition, and the segmentation every other block uses |
 | Exits — ID, exit date, voluntary/involuntary, regretted flag, reason | Retention & attrition: turnover, regretted, first-year, cohorts, heatmaps |
 | Survey results — segment (never the person), theme, score, date; an eNPS 0–10 item | Engagement & sentiment: trend vs benchmark, eNPS, drivers, heatmaps |
-| Review data — ID, cycle, self rating, manager rating, 9-box, goal completion | Performance & talent: distributions, calibration by manager, self–manager gap |
+| Review data — ID, cycle, self rating, manager rating, 9-box, goal completion | Performance & talent: distributions by department, self–manager gap |
 | Level history — ID, level, effective date | Career & mobility: promotion rate, time since promotion, time in level |
 | Salaries + bands — ID, salary, band min/mid/max, gender, level | Compensation & pay equity: compa-ratio, gender pay gap by level |
 | ATS export — requisition dates, stages, offers, source | Hiring: time to fill vs hire, funnel, source quality, offer acceptance |
@@ -122,7 +126,7 @@ formula exists, the line says so.
 - Retention by cohort · *still active at month N ÷ cohort size × 100* · survival curves
 - Turnover by segment · *rate by department × tenure band* · heatmap
 - Exit reasons · *count by categorised reason ÷ voluntary exits* · sorted horizontal bar
-- Flight risk · *no standard — model on tenure, months since promotion or raise, engagement trend, manager change, rating* · ranked table with drivers; role-gated
+- What exits have in common · *turnover rate by group: tenure band, months since promotion or raise, department, against the company rate* · horizontal bar; groups of 5+ only
 
 **3. Engagement & sentiment**
 - Engagement score · *% of responses at 4–5 on a 5-point scale across core items* · KPI with trend and benchmark
@@ -131,16 +135,16 @@ formula exists, the line says so.
 - Engagement by segment · *score by department × quarter* · heatmap
 - Participation · *responses ÷ invited × 100* · KPI; hide slices under 5
 - Open-text themes · *comments classified by theme and by positive/negative* · horizontal bar coloured by sentiment
-- Manager effectiveness · *mean of upward-feedback items per manager; define once, keep stable* · ranked bars with org median, managers with ≥5 respondents only
+- Upward feedback · *mean of upward-feedback items, company-wide and by department; define once, keep stable* · bars by department with company line; only departments with ≥3 managers and ≥5 respondents
 
 **4. Performance & talent**
 - Rating distribution · *count per level ÷ rated × 100* · bar with guideline overlay
-- Distribution by manager · *same per reviewer, ≥5 reports* · heatmap
-- Self vs manager gap · *mean(manager − self) per team* · diverging bar around zero
-- 9-box · *count per cell* · 3×3 grid
+- Distribution by department · *same per department, ≥5 rated people and ≥2 rating managers* · heatmap
+- Self vs manager gap · *mean(manager − self) per department* · diverging bar around zero
+- 9-box · *count per cell, no names* · 3×3 grid
 - Goal completion · *achieved ÷ set × 100; average progress of open goals* · line by cycle
 - Review completion · *completed ÷ assigned × 100* · progress bar
-- Pay vs performance · *rating against compa-ratio* · scatter
+- Pay vs performance · *median compa-ratio per rating band* · bar per band
 - High-performer retention · *voluntary turnover of top rating bands vs everyone else, trailing 12 months* · two lines
 
 **5. Career & mobility**
@@ -186,12 +190,12 @@ formula exists, the line says so.
 - Revenue per employee · *trailing-12-month revenue ÷ average headcount* · line with benchmark
 - Labour cost / revenue · *total comp ÷ revenue × 100* · line
 - Plan vs actual · *actual ÷ planned per department* · bullet bars
-- Attrition forecast · *trend + seasonality + risk model, with an 80% band* · line with projection band
+- Attrition forecast · *trend + seasonality at company or department level, with an 80% band* · line with projection band
 - HR-to-employee ratio · *HR headcount ÷ total* · KPI
 - Skills coverage · *at required proficiency ÷ roles requiring the skill × 100* · heatmap team × skill
 
-Every chart gets the same six filters — department, manager, level, tenure, location, employment
-type — and a period comparison. If the user can only give one or two files, build blocks 1–4 plus
+Every chart gets the same five filters — department, level, tenure, location, employment type —
+and a period comparison. If the user can only give one or two files, build blocks 1–4 plus
 the unadjusted pay gap from block 6: that's what companies of 30–1000 people actually use, and
 what an HRIS plus a performance tool can feed today.
 

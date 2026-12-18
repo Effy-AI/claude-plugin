@@ -1,13 +1,13 @@
 ---
 name: one-on-one-analysis
-description: Read months of a manager's 1-on-1 notes across their whole team at once and surface the patterns — recurring topics, unresolved commitments (the manager's own first), the manager's own habits, per-person signals of disengagement, overload, flight risk or growth, and coverage gaps — then five concrete actions. Reads Effy AI 1:1 activities and growth plans if connected. Use when the user asks "what am I missing in my 1:1s", "themes across my 1-on-1s", "patterns in my team's 1:1 notes", or wants a review of how their 1:1s are going overall.
+description: Read months of a manager's 1-on-1 notes across their whole team at once and surface the patterns — recurring topics, unresolved commitments (the manager's own first), the manager's own habits, things people raised that need a follow-up, and coverage gaps — then five concrete actions. Reads Effy AI 1:1 activities and growth plans if connected. Use when the user asks "what am I missing in my 1:1s", "themes across my 1-on-1s", "patterns in my team's 1:1 notes", or wants a review of how their 1:1s are going overall.
 ---
 
 # Find the themes across 1-on-1s
 
 The manager has been running 1:1s for months and the notes are piling up. They want to know what
-they're missing: what keeps coming up, what they keep promising and not doing, and who's showing
-signs worth attention.
+they're missing: what keeps coming up, what they keep promising and not doing, and what people
+raised that still needs an answer.
 
 Look across all of it at once. This isn't about one person or one meeting — it's the pattern the
 manager can't see because they're inside it.
@@ -82,23 +82,19 @@ If growth plans exist (in Effy AI or elsewhere), check each against the 1:1 reco
 discussed at all, is it moving, or has it gone quiet since it was set? A goal that never comes up
 in a 1:1 is a goal nobody is working on. Skip this section if no goals were set.
 
-### Signals worth attention
+### Things people raised that need a follow-up
 
-Per person, only where there's real evidence:
+Per person, only where the record shows it, and in their own words:
 
-- **Disengagement** — shorter conversations, fewer topics raised, "fine" as an answer,
-  withdrawal from things they used to care about.
-- **Overload** — the same blocker unresolved for months, scope creeping without support.
-- **Flight risk** — career conversations that stopped, growth questions that went unanswered,
-  raised ambitions that went nowhere.
-- **Growth** — someone visibly ready for more than they have. This matters as much as the risks
-  and gets noticed less.
+- **Asked for and not answered** — a career question, a request, a concern that got no reply.
+- **The same blocker, unresolved** — how many times it came up and since when.
+- **Ready-made openings** — something they said they want to learn, try or take on.
 
-For each: what you observed, the quote behind it, and how confident you are. Mark anything that's
-a stretch as a stretch.
+For each: what was said, when, and the quote.
 
-**These are signals, not conclusions.** You're telling the manager where to look. They decide
-what's actually going on by talking to the person.
+**Report what was said, not what it means about the person.** Don't label anyone as a flight risk,
+disengaged or a strong or weak performer, don't give a risk or confidence level, and don't rank or
+compare people. The manager finds out what's going on by talking to the person.
 
 ### Coverage gaps
 
@@ -120,7 +116,7 @@ Then one question for the manager to sit with. Just one.
 - **Refer to people by initials or role**, not full names, so the manager can share this analysis
   without sharing their team's private conversations.
 - **Don't soften it.** Naming a pattern the manager won't enjoy reading is the whole point.
-- **Don't diagnose anyone.** No conclusions about someone's motivation, mental state, or
+- **Don't score, rank or diagnose anyone.** No conclusions about someone's motivation, mental state, or
   intentions. Describe what was said and how often.
 - **Read-only.** Don't write to Effy AI or any other tool. If the user wants an action logged — a
   note on a growth plan, a follow-up task — draft it and write only after an explicit yes.

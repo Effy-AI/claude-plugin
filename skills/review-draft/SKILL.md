@@ -1,6 +1,6 @@
 ---
 name: review-draft
-description: Draft one performance review — a self-review, a manager review of a direct report, an upward review of a manager, or a peer review — from the user's own meetings, notes and tools, answering every question on the review form in the user's voice, with every claim cited and gaps flagged instead of filled. Use when the user asks to write, draft or prepare a performance review, self-assessment, self-evaluation, review for a direct report, upward feedback or peer feedback.
+description: Draft one performance review — a self-review, a manager review of a direct report, an upward review of a manager, or a peer review — from the user's own meetings, notes and tools, answering every question on the review form in the user's voice, with every claim cited and gaps flagged instead of filled. Leaves any rating for the user to choose. Use when the user asks to write, draft or prepare a performance review, self-assessment, self-evaluation, review for a direct report, upward feedback or peer feedback.
 ---
 
 # Draft a performance review
@@ -9,6 +9,9 @@ Draft one performance review for the user — a structured answer to every quest
 form, grounded in evidence from their own meetings and tools, written in their voice. It may be
 their self-review, or a review they're writing about someone else. The user edits the draft and
 submits it in their review system. Run once per review.
+
+**You never rate the person.** If the form asks for a score, rating or ranking, the user chooses
+it. You set out the evidence, not the answer, and you don't suggest one even if asked.
 
 **The user owns the final text.** You draft; they edit and submit. Nothing gets sent, submitted
 or shared by you.
@@ -119,8 +122,8 @@ base) so next time they're found without asking. A suggestion, not a requirement
   their manager will trust.
 
 - **Manager review.** About the user's direct report, in the user's voice as their manager. Fair
-  and specific. If the form has a rating, recommend one and justify it in two or three sentences
-  from the evidence. If the reviewee manages people, also assess their leadership: how they
+  and specific. If the form has a rating, leave it as `[your rating]` and list the evidence that
+  bears on it, for and against, without saying which rating it points to. If the reviewee manages people, also assess their leadership: how they
   develop people, set vision and context, drive execution, and build team health.
 
 - **Upward review.** About the user's manager, from where the user sits. Focus on what they
@@ -143,6 +146,8 @@ Then, for every question on the form, in order:
 Q: [the question from the review form, repeated verbatim]
 A: [your draft answer]
 ```
+
+For a rating question, the answer is `[your rating]` followed by the cited evidence.
 
 Keep each answer tight. After the last one, add:
 
@@ -174,8 +179,8 @@ Use these only if no form was found, the user has none, and they've agreed to us
   their performance fall short?
 - **Q2:** What are this team member's key strengths? What is the one area, skill or behaviour
   that would most increase their impact or growth over the next six months?
-- **Q3:** Overall performance summary — choose one: Below Expectations | Meets Expectations |
-  Exceeds Expectations. Explain your choice in two or three sentences.
+- **Q3:** In two or three sentences, what should this team member take away from this review, and
+  what support will you give them?
 
 **Upward review**
 

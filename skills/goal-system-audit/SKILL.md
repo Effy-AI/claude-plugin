@@ -1,6 +1,6 @@
 ---
 name: goal-system-audit
-description: Audit how a company sets, scores and updates goals, from its own files — goal or KPI trackers in Excel, progress updates, performance review comments, meeting notes. Reconstructs how the system works, checks it against 15 lenses (activity vs outcome goals, completion vs quality, lateness, stale goals, weights, dependencies, score distribution and more), ranks the weaknesses with evidence, and proposes what to change first. Use when the user wants to analyze goals or OKRs, review a KPI sheet, find what's wrong with goal setting, or prepare goal-setting recommendations — for their own company or a client.
+description: Audit how a company sets, scores and updates goals, from its own files — goal or KPI trackers in Excel, progress updates, performance review comments, meeting notes. Reconstructs how the system works, checks it against 15 lenses (activity vs outcome goals, completion vs quality, lateness, stale goals, weights, dependencies, score distribution and more), lists the system's weaknesses with evidence, and proposes what to change first. Use when the user wants to analyze goals or OKRs, review a KPI sheet, find what's wrong with goal setting, or prepare goal-setting recommendations — for their own company or a client. Audits the system, not the people; it does not score or rank anyone.
 ---
 
 # Goal system audit
@@ -40,8 +40,8 @@ Before criticizing, reconstruct how it works. A short factual block:
 - **Structure:** levels (company, department, team, individual), how goals cascade, who assigns
   to whom
 - **Unit of a goal:** what a goal and a metric are in practice (outcome, project, phase, task)
-- **Scoring:** how progress is entered, how weights roll up, the current overall score —
-  recompute it yourself and show the arithmetic
+- **Scoring:** how progress is entered, how weights roll up, whether the sheet's own arithmetic is
+  right. Show the formula and any error in it; don't calculate or restate a score for a person
 - **Cadence:** when goals are set, how often updated, how often revised
 - **Use of the score:** review input, bonus, reporting. If the files don't say, write "not
   stated"
@@ -80,14 +80,14 @@ every finding. A lens with no evidence gets "no evidence in the files", not a gu
    there goals that belong to another function's outcome?
 10. **Ownership and cascade.** Is each goal or phase assigned to one named person? Can you see
     which parts were handed to direct reports?
-11. **Volume.** Number of goals and sub-items per person. Many items means updates get skipped and
+11. **Volume.** Typical number of goals and sub-items per person (average and range). Many items means updates get skipped and
     nothing is a priority.
 12. **Change control and history.** How are goals changed, dropped or added mid-year, and who
     approves? Is there any record of past progress values, or only the latest?
-13. **Score distribution** (if several people or periods are available). If almost everyone ends
+13. **Score distribution** (if five or more people are available), as counts with no names. If almost everyone ends
     at 100%, the score is a completion check and can't differentiate performance.
 14. **Goals vs review comments** (if review material is available). Compare the goal score with
-    what managers and employees wrote. Look for high scores alongside critical comments, reviews
+    what managers and employees wrote, and report how often they disagree, not for whom. Look for high scores alongside critical comments, reviews
     that never mention goals, or comments about goals being unclear, changed or irrelevant.
 15. **Link to pay** (only if the files mention it). Note how the score feeds bonuses or raises and
     the incentives that creates (easy goals, protected scores). Don't recommend payout formulas,
@@ -142,7 +142,8 @@ Keep it tight: the top five weaknesses matter more than fifteen. List the rest i
 ## Rules
 
 - Every finding cites evidence from the files. No invented numbers, benchmarks or statistics.
-- Recompute scores yourself; don't trust the sheet's total.
+- Check the sheet's weights and formulas yourself; don't trust its totals.
+- Never produce a score, rating or ranking for a person, or compare named people with each other.
 - Separate what the files show from what you infer, and mark inferences.
 - The files often contain one named person's goals. Critique the system, not the person, and flag
   findings that would embarrass that person if raised bluntly.

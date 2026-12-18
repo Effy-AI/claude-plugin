@@ -76,8 +76,8 @@ Across several meetings, look for:
 - **Recurring themes** — the topic that keeps returning, which is usually the real one. If
   something has come up three times and hasn't moved, that's the meeting.
 - **Development trajectory** — where they are visibly growing, and where the gap has not moved
-- **Engagement signals** — energised, frustrated, uncertain, checked out. Quote what makes you
-  say so.
+- **What they said about how it's going** — what they're enjoying or frustrated by, in their own
+  words. Quote it; don't label their mood or engagement.
 - **Feedback history** — what was raised before, and whether it landed. Feedback given twice
   with no change is a different conversation from feedback given once.
 
@@ -144,9 +144,9 @@ Headings, in this order: **Where things stand** · **Progress on development goa
 close before the meeting** · **Open action items** · **What's worth discussing** · **Questions to
 ask** · **Feedback to give (SBI)**
 
-**Flag anything to be careful about at the very top** — a wellbeing signal, a retention risk, a
-pattern that suggests they may leave. One line, plainly, and clear that it's a read from the
-evidence, not a conclusion.
+**Put anything to handle with care at the very top** — something they said about workload,
+wellbeing or their future at the company. One line, quoting what was said and when. Don't predict
+whether they will leave, and never give the person a score, rating or risk level.
 
 **Leave out any section you have nothing for.** Delete the heading — don't keep it above "none
 recorded". The exception is **Where things stand**, which is always present; with no history at
