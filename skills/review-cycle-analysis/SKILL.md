@@ -131,11 +131,10 @@ Show the table, then the plain-words finding. Print the threshold used next to e
 ### Part B — What people wrote (judgement, labelled as such)
 
 **Read every answer. Do not sample.** Split the open text into one file per question. If there is
-too much to read yourself and subagents are available, fan the files out, but always read the
-questions leadership asked about yourself. Brief each subagent: read all of the file; return
-company-level themes only, never anything about an individual's performance; give the count of
-distinct employees, departments, and one or two verbatim quotes of 25 words or fewer with the
-department; never invent quotes or counts.
+too much for one pass, work through it one question at a time, starting with the questions
+leadership asked about, and keep running notes: the theme, the count of distinct employees, the
+departments, and one or two verbatim quotes of 25 words or fewer. Company-level themes only, never
+anything about an individual's performance.
 
 1. **Themes.** A theme needs at least two distinct employees, otherwise leave it out. For the
    question leadership cares most about, build an answer → themes map and compute counts from it,

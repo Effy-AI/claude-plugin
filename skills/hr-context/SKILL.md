@@ -313,7 +313,7 @@ Hiring, Onboarding, Surveys, HR Helpdesk.
 
 ### 4. Weekly review prompt
 
-For a scheduled weekly task (in the Claude desktop app: Settings → Scheduled tasks → New):
+For a weekly scheduled task the user sets up themselves:
 
 ```
 Review the HR context workspace.

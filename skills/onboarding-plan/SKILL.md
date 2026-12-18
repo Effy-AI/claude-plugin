@@ -60,10 +60,10 @@ to where it should be, stop and get it written first — don't build the plan on
 - Tell the user in one line that the plan needs a documented process, and offer to create it now
   with the `onboarding-process` skill (about 15–20 minutes: it reconstructs how onboarding
   actually runs from email, calendar and task tools plus a short interview).
-- On a yes, invoke `onboarding-process` and run it to the end. When the process document
+- On a yes, switch to `onboarding-process` and finish it. When the process document
   exists, come back to Step 1, read it, and continue to Step 2.
-- If the skill isn't available in this environment, tell the user to install or run
-  `onboarding-process` themselves, then re-run this skill.
+- If the skill isn't available in this environment, tell the user this plan needs
+  `onboarding-process` first, and that they can come back here once the document exists.
 
 Don't try to do that skill's job inline — a per-hire plan derived from nothing is guesswork with
 a due date attached.
@@ -196,13 +196,13 @@ stands and nothing gets created anywhere.
 
 ### Where it goes
 
-Wherever the process document says — Slack lists, Wrike, Monday.com, Asana, Notion, a shared
+Wherever the process document says — Slack lists, Wrike, Monday, Asana, Notion, a shared
 sheet. **Don't pick a tool.** If the document doesn't say where the task list lives, ask once and
 use the answer. Never default to whichever tool you happen to be connected to.
 
 Before starting, tell the user which tools you can reach right now and which you can't. For
 anything you can't reach, produce the output in a format they can paste straight into it — a CSV
-with the right column headers for that tool, or the tool's own import format — rather than
+with the right column headers for that tool, or the layout that tool accepts for uploads — rather than
 skipping it silently.
 
 ### The task list

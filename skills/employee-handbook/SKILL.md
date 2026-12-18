@@ -52,7 +52,7 @@ order of preference:
 1. The wiki the company already uses — one parent page, sections as sub-pages or headings,
    matching how that workspace is organised.
 2. File storage — a Google Doc or Word document in a folder the user names.
-3. A downloadable file (.docx or .md) if nothing is connected or the user prefers it.
+3. A Word or Markdown file if nothing is connected or the user prefers it.
 
 If more than one is possible, ask which. Don't create anything yet — you'll confirm the exact
 location and title in Step 3, right before writing, because a new page in a company wiki is
@@ -284,12 +284,12 @@ items are open, which sections need legal review and in which countries. Then st
 
 ## If the user asks for examples
 
-Public handbooks worth borrowing structure and tone from. Fetch the page — don't work from memory
-— and borrow structure only, never text or policy values.
+Public handbooks worth borrowing structure and tone from. Look the handbook up on the web — don't work from
+memory — and borrow structure only, never text or policy values.
 
-- GitLab (handbook.gitlab.com) — exhaustive reference, too big to imitate
-- PostHog (posthog.com/handbook) — mid-size remote, direct tone
-- Basecamp (github.com/basecamp/handbook) — short, founder voice
-- TTS / 18F (github.com/GSA-TTS/handbook) — onboarding checklists, public sector
-- Buffer (buffer.com/open, buffer.com/salaries) — pay transparency
-- thoughtbot (thoughtbot.com/playbook) — consultancy ways of working
+- GitLab — exhaustive reference, too big to imitate
+- PostHog — mid-size remote, direct tone
+- Basecamp — short, founder voice
+- TTS / 18F (US government) — onboarding checklists, public sector
+- Buffer (open salaries) — pay transparency
+- thoughtbot playbook — consultancy ways of working

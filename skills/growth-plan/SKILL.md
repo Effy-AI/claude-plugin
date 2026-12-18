@@ -1,6 +1,6 @@
 ---
 name: growth-plan
-description: Draft a growth plan for one person — career development, personal development, leadership development, or a performance improvement plan — grounded in their career level and what the next level asks, their latest reviews, their 1:1s and goals, then save it to Effy AI as a draft after approval. Use when a manager or HR says "build a growth plan for…", "development plan for…", "IDP", "career plan", "what should X work on to get to the next level", "turn this review into a plan", or "PIP for…".
+description: Draft a growth plan for one person — career development, personal development, leadership development, or a performance improvement plan — grounded in their career level and what the next level asks, their latest reviews, their 1:1s and goals, then save it to Effy AI as a draft after approval. Use when a manager or HR says "build a growth plan for…", "development plan for…", "IDP", "career plan", "what should X work on to get to the next level", "turn this review into a plan", or "performance improvement plan for…".
 ---
 
 # Build a growth plan

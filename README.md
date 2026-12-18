@@ -18,7 +18,7 @@ as gaps.
 
 ## Effy AI connection
 
-Installing the plugin adds the [Effy AI](https://effy.ai) connector (`https://go.effy.ai/mcp`).
+The plugin includes the [Effy AI](https://effy.ai) connector (`https://go.effy.ai/mcp`).
 You sign in with your Effy account the first time a skill uses it. With Effy connected, the
 skills read your employee directory, 1-on-1s, growth plans, career tracks and review reports,
 and can save results back to Effy after you approve them. The connector's full set of tools,
@@ -55,7 +55,7 @@ Built by [Effy AI](https://effy.ai).
 | --- | --- |
 | `review-draft` | Drafts a self, manager, upward or peer review from your own meetings and tools, every claim cited. Leaves ratings for you to choose. |
 | `review-cycle-analysis` | Turns a review cycle's data into one report on the company and its departments: how the rating scale was used, ratings without written evidence, themes, comparison with last cycle. No individual results. |
-| `review-form-audit` | Audits your review forms against last cycle's answers and rewrites the questions. Includes a Python script that computes answer statistics from a CSV export. |
+| `review-form-audit` | Audits your review forms against last cycle's answers and rewrites the questions. Calculates answer statistics from a CSV export. |
 | `career-framework` | Builds or changes career tracks, levels and the competency matrix, and records the level assignments you decide. Every change is shown as a diff before anything is written. |
 | `growth-plan` | Drafts a growth plan for one person from their career level, reviews, 1-on-1s and goals. |
 | `goal-system-audit` | Audits how goals are set, scored and updated from your own trackers and review comments, and proposes what to change first. |
@@ -159,8 +159,9 @@ them, with the averages Effy calculated. The skills don't calculate new ones.
   and that you signed in with the account that belongs to your workspace.
 - **A record is missing.** The connector shows only what your Effy role lets you see. Ask your
   workspace admin for access.
-- **`review-form-audit` can't run its script.** It needs Python 3 with pandas. Without them, ask
-  for a review of the wording only.
+- **`review-form-audit` can't calculate the statistics.** It needs code execution turned on in
+  Claude. Without it, ask for a review of the wording only.
+
 - **Anything else:** write to support@effy.ai or see the
   [help center](https://intercom.help/effy/en/collections/19809657-effy-ai-2-0).
 
@@ -170,7 +171,8 @@ them, with the averages Effy calculated. The skills don't calculate new ones.
 - Connected tools are optional but make the output specific to your company. Effy AI is
   optional; without it, every skill still runs and delivers its result as a document,
   spreadsheet or page.
-- `review-form-audit` runs a Python script and needs Python 3 with pandas.
+- `review-form-audit` works best with code execution turned on in Claude, to calculate answer
+  statistics from your CSV.
 
 ## Limits
 

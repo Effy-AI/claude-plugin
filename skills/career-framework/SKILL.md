@@ -204,7 +204,7 @@ person do — not a rating, an adjective, or a list of responsibilities.
   framework and the one most often left blank.
 - **Growth opportunities** — up the ladder, and **at least somewhere sideways**: into management,
   a sibling discipline, a specialist branch. A ladder that only goes up describes a promotion
-  path, not a career. If a level is terminal, say so.
+  path, not a career. If a level is the last one, say so.
 - **Assignment criteria (who belongs here)** — the job titles as people actually write them,
   including variants, the scope and tenure signals, and **explicit exclusions**: *"Senior
   Engineer, Engineer III, Lead Engineer with no reports. Not experienced hires in their first 90

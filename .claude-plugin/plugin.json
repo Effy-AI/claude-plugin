@@ -1,7 +1,7 @@
 {
   "name": "effy-ai",
   "displayName": "Effy AI",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "HR skills: career frameworks, growth plans, review drafts, review forms, 1-on-1s, onboarding, handbooks and group-level people analytics. Does not score or rank employees. Includes the Effy AI connector, whose tools can read, create, edit, share and delete records in your Effy workspace.",
   "author": {
     "name": "Effy AI",
